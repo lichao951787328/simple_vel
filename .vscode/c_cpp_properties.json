@@ -1,0 +1,32 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${default}",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/home/lichao/location/install/hdl_localization/include/**",
+        "/home/lichao/location/install/ndt_omp/include/**",
+        "/home/lichao/location/install/hdl_global_localization/include/**",
+        "/home/lichao/location/install/fast_gicp/include/**",
+        "/home/lichao/sim_robot/install/fast_lio/include/**",
+        "/home/lichao/sim_robot/install/bitbot_gz/include/**",
+        "/home/lichao/livox_driver/install/livox_ros_driver2/include/**",
+        "/home/lichao/mapping/install/kindr_ros/include/**",
+        "/home/lichao/mapping/install/kindr_msgs/include/**",
+        "/opt/ros/jazzy/include/**",
+        "/home/lichao/local_planner/src/simple_vel/include/**",
+        "/home/lichao/local_planner/src/teb_local_planner/teb_local_planner/include/**",
+        "include/**",
+        "/usr/include/**"
+      ],
+      "name": "ROS",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}
